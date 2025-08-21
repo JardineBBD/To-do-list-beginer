@@ -1,0 +1,105 @@
+.head_title{
+    /* background-color: aqua; */
+    position: relative;
+    top: 30px;
+    margin: 20px;
+    padding: 20px;
+    position: relative;
+    text-align: center;
+    font-size: 1.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+h1{
+    text-align: center;
+    margin-top: 50px;
+    font-size: 3.5rem;
+}
+
+.box{
+    /* background-color: black; */
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.font{
+    font-family: "Google Sans Code", monospace;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    color: #505050;
+    
+}
+
+.add-item{
+    background-color: rgb(36, 69, 255);
+    color: white;
+    width: 100px;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    font-size: 1rem;
+    margin: 0px 20px 0px 20px;
+}
+
+.delete-item{
+    background-color: rgb(255, 36, 36);
+    color: white;
+    width: 100px;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    font-size: 1rem;
+}
+
+.box-add-item{
+    width: 300px;
+    height: 30px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    padding: 5px;
+    font-size: 1rem;
+}
+
+.list-item{
+    /* background-color: rgb(255, 219, 172); */
+    margin-top: 30px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+h2.font{
+    font-size: 1.5rem;
+    color: #505050;
+    padding: 10px;
+    margin: 10px;
+    text-align: center;
+}
+
+
+button.action{
+    color: white;
+    width: 100px;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    font-size: 1rem;
+}
+
+.delete{
+    background-color: rgb(255, 36, 36);
+}
+
+.submit{
+    background-color: rgb(49, 172, 0);
+}
+
+div.div4{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 70%;
+}

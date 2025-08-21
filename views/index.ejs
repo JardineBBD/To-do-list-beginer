@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/styles/style.css"/>
+    <title>To do list</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1 class="head font">To Do List</h1>
+    <div class="head_title">
+        
+        <div class="box">
+            <form class="add" action="/add" method="post">
+                <input class="box-add-item" type="text" name="newItem" placeholder="Add the list" autocomplete="off" autofocus="true"> 
+                <button class="add-item font" type="submit">ADD</button>
+            </form>
+        </div>
+
+        <div class="list-item">
+            
+            <div class="div2">
+                <h2 class="font">Todo item</h2>
+            </div>
+            <div class="div3">
+                <h2 class="font">Status</h2>
+            </div>
+            <div class="div4">
+                <h2 class="font">Action</h2>
+            </div>
+
+          
+            <% for(let list of totaloflist) { %>
+                <div class="div2">
+                    <p class="font"><%= list.item %></p>
+                </div>
+                <div class="div3">
+                    <p class="font status"> 
+                        <%= list.status %>
+                    </p>
+                </div>
+                <div class="div4">
+                    
+                    <form action="/action" method="post" style="display: inline;">
+                        <input type="hidden" name="itemId" value="<%= list.id %>">
+                        <button id="action_submit<%= list.id %>" class="action submit" type="submit">
+                            DONE
+                        </button>
+                    </form>
+
+                    
+                    <form action="/delete" method="post" style="display: inline;">
+                        <input type="hidden" name="itemId" value="<%= list.id %>">
+                        <button id="action_delete<%= list.id %>" class="action delete" type="submit">DELETE</button>
+                    </form>
+                </div>
+            <% } %>
+        </div>
+    </div>
+</body>
+</html>
